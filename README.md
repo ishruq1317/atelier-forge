@@ -7,7 +7,7 @@
 **A boutique Reformer Pilates & CrossFit studio website, built as a client-ready, white-label demo.**
 Sunlit travertine for the Atelier, smoked basalt for the Forge, one membership, one booking flow.
 
-[**▶ Live demo**](https://atelier-forge.vercel.app) &nbsp;·&nbsp; [Features](#-flagship-features) &nbsp;·&nbsp; [Rebrand in 2 minutes](#-rebrand-for-a-new-studio-in-2-minutes) &nbsp;·&nbsp; [Deploy](#-deploy)
+[**▶ Live demo: atelier-forge-nu.vercel.app**](https://atelier-forge-nu.vercel.app) &nbsp;·&nbsp; [Features](#-flagship-features) &nbsp;·&nbsp; [Rebrand in 2 minutes](#-rebrand-for-a-new-studio-in-2-minutes) &nbsp;·&nbsp; [Deploy](#-deploy)
 
 ![React 19](https://img.shields.io/badge/React-19-171614?style=flat-square&logo=react&logoColor=F4F1EA)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-171614?style=flat-square&logo=typescript&logoColor=F4F1EA)
@@ -16,6 +16,8 @@ Sunlit travertine for the Atelier, smoked basalt for the Forge, one membership, 
 ![Languages](https://img.shields.io/badge/i18n-EN%20%7C%20DE-3E5245?style=flat-square)
 ![Currency](https://img.shields.io/badge/currency-CHF%20%7C%20€%20%7C%20£-8C2332?style=flat-square)
 ![GDPR / nDSG](https://img.shields.io/badge/GDPR%20%2F%20nDSG-ready-B0976D?style=flat-square)
+![Lighthouse mobile](https://img.shields.io/badge/Lighthouse%20mobile-99%20%C2%B7%20100%20%C2%B7%20100%20%C2%B7%20100-3E5245?style=flat-square&logo=lighthouse&logoColor=F4F1EA)
+![Lighthouse desktop](https://img.shields.io/badge/Lighthouse%20desktop-100%20%C2%B7%20100%20%C2%B7%20100%20%C2%B7%20100-3E5245?style=flat-square&logo=lighthouse&logoColor=F4F1EA)
 
 </div>
 
@@ -80,6 +82,9 @@ Architectural duality: **Travertine & Smoked Basalt**. No purple gradients, no n
 
 | Budget | Result |
 |---|---|
+| **Lighthouse, mobile** (PageSpeed, Moto G Power, slow 4G) | **99** performance · **100** accessibility · **100** best practices · **100** SEO |
+| Mobile Core Web Vitals | LCP **1.4 s** · CLS **0** · TBT **0 ms** · FCP 1.4 s |
+| **Lighthouse, desktop** | **100 · 100 · 100 · 100** · LCP 0.4 s · CLS 0 |
 | Initial JS (gzip) | ~93 KB (React + app + both languages) |
 | CSS (gzip) | ~9 KB |
 | Largest image | < 200 KB WebP, every photo ships in 2–3 widths |
@@ -138,6 +143,7 @@ The build is a static `dist/` folder, so any CDN works.
 - [x] CHF calculator, dual-space comparer and 3-step drawer with bed/rack picker work end-to-end
 - [x] 4+ motion systems with `prefers-reduced-motion` support
 - [x] WebP only, every image under 200 KB, `srcset`, skeletons, explicit dimensions
+- [x] Lighthouse 90+ on mobile (99) and desktop (100), LCP 1.4 s mobile, CLS 0
 - [x] No horizontal scroll from 360 px to 2560 px, `100dvh` and safe-area insets on phones
 - [x] Cookie banner with settings, Impressum / Privacy / AGB, EN ⇄ DE, CHF, Call / WhatsApp / Maps
 - [x] `npm run build` passes type-check, lint and bundling with zero errors
