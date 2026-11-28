@@ -1,0 +1,10 @@
+node_modules
+dist
+.vercel
+.env*
+*.log
+.DS_Store
+.claude/
+# private project briefs, not part of the public demo
+master_prompt_*.md
+*.pdf
