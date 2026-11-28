@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="ATELIER FORGE: Precision in the Atelier, Power in the Forge">
+  <rect width="640" height="360" fill="#F4F1EA"/>
+  <rect x="640" width="640" height="360" fill="#151513"/>
+  <line x1="640" y1="40" x2="640" y2="320" stroke="#B0976D" stroke-width="2"/>
+  <circle cx="640" cy="180" r="26" fill="#F4F1EA" stroke="#B0976D" stroke-width="2"/>
+  <path d="M632 172l-8 8 8 8M648 172l8 8-8 8" fill="none" stroke="#171614" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="92" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="5" fill="#8A7552">THE ATELIER · REFORMER PILATES</text>
+  <text x="72" y="190" font-family="'Playfair Display', Georgia, serif" font-size="66" fill="#171614">Precision in the</text>
+  <text x="72" y="268" font-family="'Playfair Display', Georgia, serif" font-size="66" font-style="italic" fill="#3E5245">Atelier.</text>
+  <text x="712" y="92" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="5" fill="#B0976D">THE FORGE · CROSSFIT</text>
+  <text x="712" y="190" font-family="'Playfair Display', Georgia, serif" font-size="66" fill="#F4F1EA">Power in the</text>
+  <text x="712" y="268" font-family="'Playfair Display', Georgia, serif" font-size="66" font-style="italic" fill="#C9576A">Forge.</text>
+  <text x="72" y="322" font-family="Georgia, serif" font-size="20" letter-spacing="6" fill="#171614">ATELIER FORGE</text>
+  <text x="1208" y="322" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#CFC9BD">ZÜRICH SEEFELD · EN | DE · CHF</text>
+</svg>
