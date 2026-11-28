@@ -58,7 +58,7 @@ export default function Calculator() {
 
   return (
     <section id="membership" className="wrap py-[clamp(56px,7vw,104px)]" aria-labelledby="calc-h">
-      <div data-reveal><p className="eyebrow m-0 mb-4">{c.eyebrow}</p><h2 id="calc-h" className="h2 max-w-[760px]">{c.a} <em>{c.b}</em></h2></div>
+      <div data-reveal><p className="eyebrow m-0 mb-4">{c.eyebrow}</p><h1 id="calc-h" className="h2 max-w-[760px]">{c.a} <em>{c.b}</em></h1></div>
 
       <div className="mt-12 flex flex-wrap items-stretch gap-6">
         <div className="flex min-w-0 flex-[1.2_1_460px] flex-col gap-8 rounded-2xl border border-[rgba(21,21,19,.08)] bg-white p-[clamp(24px,3vw,40px)]">

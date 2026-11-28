@@ -1,6 +1,7 @@
 import { money, siteConfig } from '../config/siteConfig'
 import { useApp } from '../state'
 import { magnet } from '../lib/fx'
+import { Link } from '../router'
 import Picture from './Picture'
 
 export default function Hero() {
@@ -15,7 +16,7 @@ export default function Hero() {
         </h1>
         <p className="rise mt-7 mb-0 max-w-[520px] text-lg leading-relaxed text-ink2" style={{ animationDelay: '.24s' }}>{h.lede}</p>
         <div className="rise mt-9 flex flex-wrap gap-3.5" style={{ animationDelay: '.36s' }}>
-          <a href="#schedule" className="pill pill-ghost magnetic" {...magnet}>{h.cta1}</a>
+          <Link to="/schedule" className="pill pill-ghost magnetic" {...magnet}>{h.cta1}</Link>
           <button type="button" className="pill pill-forge magnetic" onClick={() => openBooking()} {...magnet}>{h.cta2} <span className="num">{money(siteConfig.trialPrice)}</span> {h.trial}</button>
         </div>
         <dl className="rise mt-12 flex flex-wrap gap-7 border-t border-[rgba(21,21,19,.12)] pt-7" style={{ animationDelay: '.42s' }}>

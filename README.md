@@ -29,6 +29,19 @@ Sunlit travertine for the Atelier, smoked basalt for the Forge, one membership, 
 
 Boutique studio owners judge a website the way they judge a studio: by atmosphere and detail. This demo is built to be opened on a video call or on a phone over 4G and feel like a bespoke Zürich creative-studio build, not a template. Every button does something real: the schedule counts spots live, the body-map recommends classes, the calculator prices plans in CHF, and every path ends in a working three-step booking.
 
+## ✦ Pages
+
+| Page | URL | What's on it |
+|---|---|---|
+| **Home** | [`/`](https://atelier-forge-nu.vercel.app/) | Hero, dual-space comparer, a guide to every page, member stories |
+| **Live Schedule** | [`/schedule`](https://atelier-forge-nu.vercel.app/schedule) | 7-day timetable with filters, live spots and booking |
+| **Body-Map** | [`/body-map`](https://atelier-forge-nu.vercel.app/body-map) | Zone selector with Pilates + CrossFit matches |
+| **Membership** | [`/membership`](https://atelier-forge-nu.vercel.app/membership) | CHF plan and savings calculator |
+| **Coaches** | [`/coaches`](https://atelier-forge-nu.vercel.app/coaches) | Coach profiles and studio rituals |
+| **FAQ** | [`/faq`](https://atelier-forge-nu.vercel.app/faq) | Beginner, grip-sock, cancellation and rebate answers |
+
+Every page has its own URL and browser-tab title, so links can be shared and opened directly. Each page loads as its own small code chunk.
+
 ## ✦ Flagship features
 
 | | Feature | What it does |
@@ -85,7 +98,7 @@ Architectural duality: **Travertine & Smoked Basalt**. No purple gradients, no n
 | **Lighthouse, mobile** (PageSpeed, Moto G Power, slow 4G) | **99** performance · **100** accessibility · **100** best practices · **100** SEO |
 | Mobile Core Web Vitals | LCP **1.4 s** · CLS **0** · TBT **0 ms** · FCP 1.4 s |
 | **Lighthouse, desktop** | **100 · 100 · 100 · 100** · LCP 0.4 s · CLS 0 |
-| Initial JS (gzip) | ~93 KB (React + app + both languages) |
+| Initial JS (gzip) | ~89 KB (React + Home + both languages); each other page adds 1–3 KB on first visit |
 | CSS (gzip) | ~9 KB |
 | Largest image | < 200 KB WebP, every photo ships in 2–3 widths |
 | Booking drawer / legal modals | 3.6 KB / 1.9 KB, loaded on demand |
@@ -96,16 +109,22 @@ Architectural duality: **Travertine & Smoked Basalt**. No purple gradients, no n
 src/
 ├── config/siteConfig.ts     ← the only file you edit to rebrand
 ├── i18n/en.ts · de.ts       ← every word on the page, English + German
+├── router.tsx               ← page list (ROUTES), <Link>, tiny History-API router
+├── pages/Home.tsx           ← home page; feature pages are the components below
 ├── state.tsx                ← language, booking drawer, legal + cookie state
 ├── styles.css               ← brand tokens, glass, liquid pills, neu-depth, motion
 ├── lib/                     ← magnetic / tilt / reveal helpers, focus-trap hook
 └── components/              ← Navbar · Hero · Comparer · Schedule · BodyMap · Calculator
-                               Showcase · Stories (+FAQ) · Footer · CookieBanner · QuickDock
+                               Showcase · Stories · Faq · Footer · CookieBanner · QuickDock
                                BookingDrawer · LegalModal · Picture · Seg · Icons
 public/
 ├── img/                     ← WebP photography in 2–3 widths each
-└── fonts/                   ← variable woff2 (Latin)
+├── fonts/                   ← variable woff2 (Latin)
+└── _redirects               ← Netlify: serve index.html for /schedule, /faq, …
+vercel.json                  ← Vercel: same rewrite, so deep links never 404
 ```
+
+**Add a page:** add `['/your-page', 'navKey']` to `ROUTES` in `src/router.tsx`, its label to `nav` in both language files, and a `lazy(() => import(...))` entry to `PAGES` in `src/App.tsx`.
 
 ## ✦ Run it locally
 
@@ -133,7 +152,7 @@ The build is a static `dist/` folder, so any CDN works.
 |---|---|---|
 | **Vercel** | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/ishruq1317/atelier-forge) | Framework preset **Vite** (auto-detected) |
 | **Netlify** | [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/ishruq1317/atelier-forge) | Build `npm run build`, publish `dist` |
-| **Cloudflare Pages** | Dashboard → *Workers & Pages* → *Create* → *Pages* → connect this repo | Build `npm run build`, output `dist` |
+| **Cloudflare Pages** | Dashboard → *Workers & Pages* → *Create* → *Pages* → connect this repo | Build `npm run build`, output `dist` (deep links work out of the box: no `404.html` means SPA mode) |
 
 ## ✦ Quality checklist
 
@@ -156,6 +175,6 @@ The build is a static `dist/` folder, so any CDN works.
 
 <div align="center">
 
-**Demo crafted by Ashik** · white-label web builds for European boutique studios
+**Demo crafted by [Hasin Ishruq](https://github.com/ishruq1317)** · white-label web builds for European boutique studios
 
 </div>

@@ -43,7 +43,7 @@ export default function Schedule() {
   return (
     <section id="schedule" className="wrap py-[clamp(56px,7vw,104px)]" aria-labelledby="schedule-h">
       <div className="flex flex-wrap items-end justify-between gap-6" data-reveal>
-        <div><p className="eyebrow m-0 mb-4">{s.eyebrow}</p><h2 id="schedule-h" className="h2">{s.a} <em>{s.b}</em></h2></div>
+        <div><p className="eyebrow m-0 mb-4">{s.eyebrow}</p><h1 id="schedule-h" className="h2">{s.a} <em>{s.b}</em></h1></div>
         <p className="m-0 inline-flex items-center gap-2 text-[13px] text-ink2"><span className="pulse h-2 w-2 rounded-full bg-atelier" aria-hidden="true" />{s.live} <span className="num">{pad(now.getHours())}:{pad(now.getMinutes())}</span></p>
       </div>
 
