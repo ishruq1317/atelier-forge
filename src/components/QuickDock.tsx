@@ -7,18 +7,24 @@ const btn = 'flex h-11 w-11 items-center justify-center rounded-full text-ink tr
 
 export default function QuickDock() {
   // Slides away while scrolling down so it never sits on top of buttons you are reading; returns on scroll up.
-  const [hidden, setHidden] = useState(false)
+  const [scrollingDown, setScrollingDown] = useState(false)
+  const [atFooter, setAtFooter] = useState(false)
   useEffect(() => {
     let last = window.scrollY
     const onScroll = () => {
       const y = window.scrollY
       if (Math.abs(y - last) < 8) return
-      setHidden(y > last && y > 300)
+      setScrollingDown(y > last && y > 300)
       last = y
     }
     window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
+    // Also step aside while the footer is visible, so footer links are never covered.
+    const io = new IntersectionObserver(([e]) => setAtFooter(e.isIntersecting))
+    const footer = document.querySelector('footer')
+    if (footer) io.observe(footer)
+    return () => { window.removeEventListener('scroll', onScroll); io.disconnect() }
   }, [])
+  const hidden = scrollingDown || atFooter
 
   return (
     <nav aria-label="Quick actions" className={`glass fixed right-3 z-30 flex flex-col gap-0.5 rounded-full p-1 transition-transform duration-700 ease-out sm:right-4 sm:p-1.5 ${hidden ? 'translate-x-[calc(100%+24px)]' : ''}`} style={{ bottom: 'calc(16px + env(safe-area-inset-bottom))' }}>

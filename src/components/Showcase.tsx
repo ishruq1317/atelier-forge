@@ -14,7 +14,7 @@ export default function Showcase() {
         <div className="wrap flex flex-wrap items-start gap-[clamp(32px,5vw,80px)] py-[clamp(56px,7vw,112px)]">
           <header className="min-w-0 flex-[1_1_300px] lg:sticky lg:top-28" data-reveal>
             <p className="eyebrow m-0 mb-4" style={{ color: '#B0976D' }}>{c.eyebrow}</p>
-            <h2 id="coaches-h" className="h2">{c.a} <em className="text-[#D9C7A6]">{c.b}</em></h2>
+            <h1 id="coaches-h" className="h2">{c.a} <em className="text-[#D9C7A6]">{c.b}</em></h1>
             <p className="m-0 mt-6 max-w-[380px] leading-[1.65] text-mist">{c.lede}</p>
             <p className="num m-0 mt-8 text-[13px] text-brass">{c.stat}</p>
           </header>

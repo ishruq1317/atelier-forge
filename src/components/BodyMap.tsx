@@ -56,7 +56,7 @@ export default function BodyMap() {
       <div className="wrap py-[clamp(56px,7vw,104px)]">
         <div data-reveal>
           <p className="eyebrow m-0 mb-4" style={{ color: '#6F5D40' }}>{b.eyebrow}</p>
-          <h2 id="bodymap-h" className="h2 max-w-[760px]">{b.a} <em>{b.b}</em></h2>
+          <h1 id="bodymap-h" className="h2 max-w-[760px]">{b.a} <em>{b.b}</em></h1>
         </div>
 
         <div className="mt-12 flex flex-wrap gap-[clamp(32px,5vw,72px)]">

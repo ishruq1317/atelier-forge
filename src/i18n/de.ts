@@ -4,7 +4,7 @@ const plan = (ref: string, refWhy: string, cf: string, cfWhy: string, tip: strin
 
 export const de: Dict = {
   locale: 'de-CH',
-  nav: { schedule: 'Live-Stundenplan', bodymap: 'Body-Map', membership: 'Mitgliedschaft', coaches: 'Coaches', faq: 'FAQ', open: 'Zürich Seefeld · Geöffnet bis', book: 'Probetraining', menu: 'Menü', close: 'Schliessen' },
+  nav: { home: 'Startseite', schedule: 'Live-Stundenplan', bodymap: 'Body-Map', membership: 'Mitgliedschaft', coaches: 'Coaches', faq: 'FAQ', open: 'Zürich Seefeld · Geöffnet bis', book: 'Probetraining', menu: 'Menü', close: 'Schliessen' },
   hero: {
     eyebrow: 'Boutique Reformer Pilates & CrossFit · Seefeld',
     a: 'Präzision im', b: 'Kraft in der',
@@ -13,8 +13,18 @@ export const de: Dict = {
     s1: 'Reformer pro Klasse', s2: 'Racks auf dem Forge-Floor', s3: 'Täglich geöffnet',
     badge: 'Reformer Sculpt — noch 2 Betten', proof: 'Google-verifiziert · Qualitop-zertifiziert · Max. 10 Reformer',
   },
+  home: {
+    eyebrow: 'Das Studio entdecken', a: 'Alles,', b: 'nur einen Tipp entfernt.',
+    items: {
+      schedule: 'Sieben Tage Klassen, live gezählt. Reformer oder Rack in zwei Tipps reservieren.',
+      bodymap: 'Körperzone antippen und passende Pilates- und CrossFit-Klassen erhalten, auch verletzungsschonend.',
+      membership: 'Drop-In, 10er-Abo oder Mitgliedschaft: Ihre echten Monatskosten in CHF, inklusive Rückerstattungen.',
+      coaches: 'Lernen Sie Elena, Julian und Sofia kennen, dazu die Rituale, die bei jedem Besuch inklusive sind.',
+      faq: 'Grip-Socken, Stornierungen, Rückerstattungen der Versicherung und Ihre allererste Klasse.',
+    },
+  },
   spaces: {
-    eyebrow: '02 — Die Räume', a: 'Zwei Welten,', b: 'eine Mitgliedschaft.',
+    eyebrow: 'Die Räume', a: 'Zwei Welten,', b: 'eine Mitgliedschaft.',
     lede: 'Ziehen Sie den Regler: von der akustischen Ruhe des Atelier-Lofts auf den Performance-Floor der Forge.',
     left: 'THE ATELIER · PRÄZISION & KONTROLLE', right: 'THE FORGE · KRAFT & METCON',
     leftSpec: 'Warmer Travertin · 10 Balanced Body Allegro 2 Reformer · Akustikdecke',
@@ -22,7 +32,7 @@ export const de: Dict = {
     aria: 'Ziehen, um The Atelier und The Forge zu vergleichen', hint: 'Tipp: Regler fokussieren und ← → nutzen. Auf dem Handy seitlich wischen; vertikales Scrollen bleibt frei.',
   },
   schedule: {
-    eyebrow: '03 — Live-Stundenplan', a: 'Sieben Tage,', b: 'live gezählt.', live: 'Live · aktualisiert',
+    eyebrow: 'Live-Stundenplan', a: 'Sieben Tage,', b: 'live gezählt.', live: 'Live · aktualisiert',
     today: 'Heute', all: 'Alle', ref: 'Reformer Pilates', cf: 'CrossFit & Conditioning', mob: 'Mobility & Recovery',
     allLevels: 'Alle Level', low: 'Low Impact / Sculpt', high: 'High Output / WOD', allCoaches: 'Alle Coaches',
     reserve: 'Platz reservieren', waitlist: 'Auf Warteliste', waitOnly: 'Nur Warteliste',
@@ -30,7 +40,7 @@ export const de: Dict = {
     empty: 'Keine passenden Klassen an diesem Tag. Filter anpassen oder anderen Tag wählen.', min: 'Min.', intensity: 'Intensität',
   },
   bodymap: {
-    eyebrow: '04 — Body-Map', a: 'Wählen Sie eine Zone.', b: 'Wir planen die Woche.',
+    eyebrow: 'Body-Map', a: 'Wählen Sie eine Zone.', b: 'Wir planen die Woche.',
     front: 'Vorne / Anterior', back: 'Hinten / Posterior', target: 'Target & Sculpt', safe: 'Verletzungsschonend',
     targetTag: 'TARGET & SCULPT', safeTag: 'VERLETZUNGSSCHONEND', refMatch: 'REFORMER-EMPFEHLUNG', cfMatch: 'CROSSFIT-EMPFEHLUNG', cfMod: 'GELENKSCHONENDE ANPASSUNG',
     ratio: 'Empfohlenes Wochenverhältnis', next: 'Nächster freier Termin', today: 'Heute', tomorrow: 'Morgen', cta: 'Empfohlene Klasse reservieren', zones: 'Körperzonen',
@@ -56,7 +66,7 @@ export const de: Dict = {
     },
   },
   calc: {
-    eyebrow: '05 — Mitgliedschaft', a: 'Ihr Plan,', b: 'live gerechnet.',
+    eyebrow: 'Mitgliedschaft', a: 'Ihr Plan,', b: 'live gerechnet.',
     freq: 'Trainings pro Woche', perWeek: 'Trainings pro Woche', mix: 'Disziplin-Mix', tier: 'Verpflichtung', benefits: 'Gesundheits-Benefits',
     mixes: { ref: 'Nur Reformer Pilates', cf: 'Nur CrossFit Forge', hybrid: 'Hybrid Atelier + Forge' },
     tiers: { drop: 'Drop-In', pack: '10er-Abo', mon: 'Monatlich', ann: 'Jahres-Founder' },
@@ -65,7 +75,7 @@ export const de: Dict = {
     rebate: 'inkl. geschätzter Rückerstattung von', perYear: '/Jahr', memOnly: 'Rückerstattungen gelten nur für Mitgliedschaften', perMonth: 'Klassen / Monat · Demo-Preise, in siteConfig.ts anpassbar', cta: 'Probetraining sichern & Preis fixieren',
   },
   coaches: {
-    eyebrow: '06 — Coaches & Rituale', a: 'Die Menschen', b: 'hinter der Form.',
+    eyebrow: 'Coaches & Rituale', a: 'Die Menschen', b: 'hinter der Form.',
     lede: 'Ein Pilates-Lead, ein CF-L3 Head Coach und eine Physiotherapeutin: derselbe Technik-Standard, auf beiden Böden.', stat: '3 COACHES · 41 JAHRE ERFAHRUNG · 2 RÄUME',
     list: {
       elena: { role: 'LEAD PILATES · THE ATELIER', bio: 'Ehemalige Tänzerin. Baut jedes Reformer-Programm um Atmung, Ausrichtung und langsame Kraft.', creds: 'STOTT PILATES® · BALANCED BODY® · 14 J.' },
@@ -82,7 +92,7 @@ export const de: Dict = {
     ],
   },
   stories: {
-    eyebrow: '07 — Mitglieder-Geschichten',
+    eyebrow: 'Mitglieder-Geschichten',
     main: { pre: 'Nach meinem zweiten Kind konnte ich meinem Core nicht mehr trauen. Elena hat ihn am Reformer neu aufgebaut, Julian hat mir das Bracing unter der Hantel beigebracht.', em: 'Acht Monate später habe ich mein Körpergewicht gehoben.', who: 'Mara S.', where: 'Zürich-Enge · Mitglied seit 2025', mix: '2× Reformer + 2× Forge' },
     two: { quote: 'Zwei Bandscheibenvorwölbungen, drei Physios. Mit Sofias schonender Skalierung bin ich zurück auf dem Forge-Floor, ohne einen einzigen Rückfall.', who: 'Lukas B.', where: 'Küsnacht' },
     three: { quote: 'Qualitop hat die Hälfte meiner Mitgliedschaft übernommen. Der Rechner lag auf den Franken genau.', who: 'Chloé R.', where: 'Seefeld' },

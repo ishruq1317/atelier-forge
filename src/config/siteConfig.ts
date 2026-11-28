@@ -41,7 +41,8 @@ export const siteConfig = {
   currency: { symbol: 'CHF', locale: 'de-CH' },
   trialPrice: 29,
   showCredit: true,
-  creditText: 'Demo crafted by Ashik',
+  creditText: 'Demo crafted by Hasin Ishruq',
+  creditUrl: 'https://github.com/ishruq1317',
   coaches: [
     { id: 'elena', name: 'Elena Vogt', img: 'coach-elena', ratio: '4 / 5' },
     { id: 'julian', name: 'Julian Keller', img: 'coach-julian', ratio: '3 / 4' },
